@@ -41,6 +41,7 @@ Ecosistema de microservicios desarrollado en **Java 21** y **Spring Boot** para 
 ---
 
 ## Modo 1: Uso en Entorno Local (Desarrollo y Portal Web)
+(Solo funciona el modo local en la branch Conexión_web)
 
 En este modo todos los microservicios corren directamente en tu computador (`localhost`), permitiendo trabajar simultáneamente con la aplicación móvil (`talleresPH`) y el **Panel Administrativo Web** (`panel-talleres-padre-hurtado` en `http://localhost:3000`).
 
